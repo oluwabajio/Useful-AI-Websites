@@ -108,6 +108,7 @@ Website | Description | Pricing |
 |---|---|---|
 | [Fliki](https://fliki.ai/) |  Turn text into videos with AI voices. | Freemium | 
 | [Tavus](https://www.tavus.io/) | The Most Advanced AI Video Personalization Platform | Premium | 
+| [LobbyClip](https://www.lobbyclip.com/) | Combines two photos of friends, couples or pets into hotel-lobby duo videos. | Paid video; free layout previews |
 | [Synthesia](https://www.synthesia.io/) | Create videos from plain text in minutes. | Freemium | 
 | [Hour One](https://hourone.ai/) | Make AI Videos To Train Anyone or Explain Anything | Freemium | 
 | [Rephrase.ai](https://rephrase.ai/) | Convert your text into highly engaging videos within minutes | Freemium | 
